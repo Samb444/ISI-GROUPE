@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Groupe ISI : découvrez nos pôles et formations dans une visite 3D immersive.">
+  <title>Groupe ISI — Établissement d'enseignement supérieur</title>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500&display=swap"></noscript>
+  <link rel="stylesheet" href="css/home3d.css">
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <header class="hud-top">
+    <a href="index.html" class="logo"><span class="logo-mark">ISI</span><span>GROUPE ISI</span></a>
+    <a href="boutique.html" class="top-link">Visite 3D</a>
+  </header>
+
+  <nav class="dots" id="dots" aria-label="Sections"></nav>
+
+  <main>
+    <section class="screen left hero">
+      <div class="card">
+        <p class="eyebrow">Dakar · Sénégal</p>
+        <h1>Former les talents<br>de demain.</h1>
+        <p class="lead">Découvrez le Groupe ISI, ses pôles et ses formations, dans une visite 3D immersive.</p>
+        <a class="btn solid" href="boutique.html">Entrer dans la visite 3D</a>
+      </div>
+      <div class="scroll-hint">Faites défiler ↓</div>
+    </section>
+
+    <section class="screen right about">
+      <div class="card">
+        <p class="eyebrow">Le Groupe</p>
+        <h2>Un campus,<br>plusieurs pôles.</h2>
+        <p>Informatique, gestion, commerce, réseaux : des parcours pensés pour les métiers d'aujourd'hui et de demain.</p>
+        <ul class="stats">
+          <li><b id="stat-poles"></b><span>pôles</span></li>
+          <li><b id="stat-formations"></b><span>formations</span></li>
+          <li><b>Dakar</b><span>campus</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <div id="pole-sections"></div>
+
+    <section class="screen center cta">
+      <div class="card">
+        <h2>Entrez dans<br>l'établissement.</h2>
+        <p>Survolez Dakar, approchez du campus, poussez la porte et explorez chaque formation.</p>
+        <a class="btn solid" href="boutique.html">Lancer la visite 3D</a>
+        <p class="foot">© <span id="year"></span> Groupe ISI · Dakar, Sénégal · <span id="mail"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <div class="loader" id="loader"><div class="spinner"></div><p>Chargement…</p></div>
+  <div class="nogl" id="nogl" hidden>
+    <p>La 3D n'est pas disponible sur ce navigateur.<br><a href="boutique.html">Voir la page formations</a></p>
+  </div>
+
+  <script src="js/diagnostic.js"></script>
+  <script src="js/three.min.js"></script>
+  <script>window.THREE || document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"><\/script>')</script>
+  <script src="js/data.js"></script>
+  <script src="js/home3d.js"></script>
+</body>
+</html>

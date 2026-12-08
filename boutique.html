@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Visite 3D du Groupe ISI : pôles et formations.">
+  <title>Collection 3D — Groupe ISI</title>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500&display=swap"></noscript>
+  <link rel="stylesheet" href="css/boutique3d.css">
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <header class="hud-top">
+    <a href="index.html" class="logo"><span class="logo-mark">ISI</span><span>GROUPE ISI</span></a>
+    <ol class="crumbs" id="crumbs">
+      <li data-stage="0" class="on">Dakar</li>
+      <li data-stage="1">Établissement</li>
+      <li data-stage="2">Intérieur</li>
+    </ol>
+  </header>
+
+  <div class="hud-bottom">
+    <p class="eyebrow" id="hud-eyebrow"></p>
+    <h1 id="hud-title"></h1>
+    <p class="hint" id="hud-hint"></p>
+  </div>
+
+  <button class="back" id="back" hidden>← Retour</button>
+  <div class="pin-label" id="pin-label">Groupe ISI · Cliquez ici</div>
+  <aside class="panel" id="panel" hidden></aside>
+
+  <div class="loader" id="loader"><div class="spinner"></div><p>Chargement de la visite…</p></div>
+  <div class="nogl" id="nogl" hidden>
+    <p>La 3D n'est pas disponible sur ce navigateur.<br><a href="index.html">Retour à l'accueil</a></p>
+  </div>
+
+  <script src="js/diagnostic.js"></script>
+  <script src="js/three.min.js"></script>
+  <script>window.THREE || document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"><\/script>')</script>
+  <script src="js/data.js"></script>
+  <script src="js/boutique3d.js"></script>
+</body>
+</html>
